@@ -1,0 +1,31 @@
+{
+  "name": "internship-portal-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Challenge FS-02: Internship Registration & Tracking Portal",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed:admin": "node scripts/createAdmin.js"
+  },
+  "keywords": [
+    "internship",
+    "express",
+    "mysql",
+    "multer",
+    "jwt"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.12.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
